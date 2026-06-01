@@ -1,0 +1,41 @@
+# SystemVerilog / Questa / Vivado
+*.log
+*.jou
+*.pb
+*.wdb
+*.vcd
+*.lso
+*.stacktrace
+transcript
+work/
+*.ini
+*.mti
+vsim.wlf
+vlog.opt
+*.str
+*.tmp
+
+# Synopsys
+*.synproj
+*.dc_shell
+syn/
+SYN.alog
+
+# Vivado
+*.xpr
+*.xdc
+*.v
+*.vh
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+
+# Editor
+*.swp
+*.swo
+*~
+.vs/
+.vscode/
